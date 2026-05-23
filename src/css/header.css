@@ -1,0 +1,30 @@
+
+
+.header{
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    margin-bottom: 30px;
+
+    & h1 {
+    font: var(--title)
+    }
+
+    & p {
+        font: var(--p-md);
+        color: var(--secondary-content);
+    }
+
+    & .date-input {
+        & input {
+            border: 1px solid var(--secondary-content);
+            padding: 1rem;
+            border-radius: 20px;
+            width: 172px;
+            height: 60px;
+            font: var(--p-md);
+            background-color: var(--bg);
+            color: var(--secondary-content);
+        }
+    }
+}

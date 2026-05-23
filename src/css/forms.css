@@ -1,0 +1,27 @@
+.agendamento-interface {
+    background-color: #23242C;
+    max-width: 477px;
+    padding: 40px;
+    margin: auto;
+
+    form {
+        margin-block: 28px;
+        & .label {
+            gap: 10px;
+            display: grid;
+
+            & input {
+                border: 1px solid var(--tertiary-content);
+                color: var(--border-primary);
+                background-color: #23242C;
+                border-radius: 8px;
+                padding: 12px;
+            }
+
+            &:not(:last-child) {
+                margin-bottom: 16px;
+            }
+        }
+    }
+    
+}

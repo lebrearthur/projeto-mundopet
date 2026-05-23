@@ -1,0 +1,9 @@
+.app-name {
+    background-color: #2E2C30;
+    align-items: center;
+    width: fit-content;
+    color: #9282FA;
+    gap: 5px;
+    padding: 12px 20px;
+    border-bottom-right-radius: 10px;
+}

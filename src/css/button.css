@@ -1,0 +1,10 @@
+.button {
+    background-color: var(--bg-brand);
+    padding: 12px 20px;
+    border: none;
+    color: #050505;
+    font: var(--label-lg);
+    border-radius: 12px;
+    margin-left: auto;
+    display: block;
+}

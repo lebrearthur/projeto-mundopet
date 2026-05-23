@@ -1,0 +1,14 @@
+main {
+    & .schedule {
+        max-width: 871px;
+        margin: auto;
+        padding: 40px 80px;
+        position: relative;
+    }
+    
+    & .btn {
+        position: absolute;
+        right: 100px;
+        bottom: 100px;
+    }
+}
