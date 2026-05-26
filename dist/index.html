@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mundo Pet</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+<script defer src="main.js"></script></head>
+<body>
+    <div class="app-name flex">
+        <img src="src/assets/Dog-Duotone--Streamline-Phosphor.svg" alt="">
+        <h3>MUNDO PET</h3>
+    </div>
+    <main>
+        <div class="schedule">
+
+                <div class="header flex">
+                    <div class="header-info">
+                        <h1>Sua agenda</h1>
+                    <p>
+                        Aqui você pode ver todos os clientes e serviços agendados para hoje.
+                    </p>
+                </div>
+                    <div class="date-input">
+                        <input type="date" name="date" id="date">
+                    </div>
+                </div>
+                
+            
+            <div class="agendamentos">
+                <div class="period-morning">
+                    <ul>
+                        <div class="title flex">
+                            <div class="period-icon flex">
+                                <img src="src/assets/Sun-Fog--Streamline-Solar.svg" alt="Ícone de sol">
+                                <h2>Manhã</h2>
+                            </div>
+                            <div class="period-hour">
+                                <h2>9hr-12hr</h2>
+                            </div>
+                        </div>
+                        <div class="divisor time-divisor"></div>
+                            <!--Exemplo-->
+                        <li>
+                            <div class="item">
+                                <div class="info flex">
+                                    <h2>09:00</h2>
+                                    <p>Thor / Fernanda Costa</p>
+                                </div>
+                                <div class="service">
+                                    <p>Vacinação</p>
+                                </div>
+                                <div class="remove">
+                                    <a href="">Remover agendamento</a>
+                                </div>
+                            </div>
+                        <div class="divisor"></div>
+
+                        </li>
+
+                        <li>
+                            <div class="item">
+                                <div class="info flex">
+                                    <h2>09:00</h2>
+                                    <p>Thor / Fernanda Costa</p>
+                                </div>
+                                <div class="service">
+                                    <p>Vacinação</p>
+                                </div>
+                                <div class="remove">
+                                    <a href="">Remover agendamento</a>
+                                </div>
+                            </div>
+                        <div class="divisor"></div>
+
+                        </li>
+                        
+                        <li>
+                            <div class="item">
+                                <div class="info flex">
+                                    <h2>09:00</h2>
+                                    <p>Thor / Fernanda Costa</p>
+                                </div>
+                                <div class="service">
+                                    <p>Vacinação</p>
+                                </div>
+                                <div class="remove">
+                                    <a href="">Remover agendamento</a>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="period-evening">
+                <ul>
+                    <div class="title flex">
+                        <div class="period-icon flex">
+                            <img src="src/assets/Cloud-Sun-4--Streamline-Solar.svg" alt="Ícone de nuvem com Sol">
+                            <h2>Tarde</h2>
+                        </div>
+                        <div class="period-hour">
+                            <h2>12hr-17hr</h2>
+                        </div>
+                    </div>
+                    <div class="divisor time-divisor"></div>
+                    <li>
+                            <div class="item">
+                                <div class="info flex">
+                                    <h2>09:00</h2>
+                                    <p>Thor / Fernanda Costa</p>
+                                </div>
+                                <div class="service">
+                                    <p>Vacinação</p>
+                                </div>
+                                <div class="remove">
+                                    <a href="">Remover agendamento</a>
+                                </div>
+                            </div>
+                        </li>
+                </ul>
+                </div>
+                <div class="period-night">
+                    <ul>
+                    <div class="title flex">
+                        <div class="period-icon flex">
+                            <img src="src/assets/Moon Stars.svg" alt="Ícone de Lua com Estrelas">
+                            <h2>Noite</h2>
+                        </div>
+                        <div class="period-hour">
+                            <h2>18hr-21hr</h2>
+                        </div>
+                    </div>
+                    <div class="divisor time-divisor"></div>
+                    <li>
+                            <div class="item">
+                                <div class="info flex">
+                                    <h2>09:00</h2>
+                                    <p>Thor / Fernanda Costa</p>
+                                </div>
+                                <div class="service">
+                                    <p>Vacinação</p>
+                                </div>
+                                <div class="remove">
+                                    <a href="">Remover agendamento</a>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+       
+        <div class="btn">
+            <button class="button">NOVO AGENDAMENTO</button>
+        </div>
+    </main>  
+
+    
+
+    <div class="agendamento-interface">
+        <div class="header header-info">
+            <h2>Agende um atendimento</h2>
+            <p>
+                Preencha os dados do cliente para realizar o agendamento:
+            </p>
+        </div>
+
+        <form>
+            <div class="label">
+                <label for="tutor">Nome do Tutor</label>
+                <input type="text" name="tutor" id="tutor" required placeholder="Helena Souza">
+            </div>
+
+            <div class="label">
+                <label for="pet">Nome do Pet</label>
+                <input type="text" name="pet" id="pet" required placeholder="Cheddar">
+            </div>
+
+            <div class="label">
+                <label for="tel">Telefone</label>
+                <input type="text" name="tel" id="tel" required placeholder="(00) 00000-0000">
+            </div>
+
+            <div class="label">
+                <label for="service">Descrição de serviço</label>
+                <input type="text" name="service" id="service" required placeholder="Banho e Tosa">
+            </div>
+
+            <div class="label">
+                <div class="label">
+                    <label for="date">Data</label>
+                    <input type="date" name="date" id="date" required>
+                </div>
+
+                <div class="label">
+                    <label for="hour">Hora</label>
+                    <input type="time" name="hour" id="hour" required>
+                </div>
+            </div>
+            
+            <button class="button" id="form-button">AGENDAR</button>
+        </form>
+        
+    </div>
+</body>
+</html>
