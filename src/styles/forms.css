@@ -6,6 +6,11 @@
 
     form {
         margin-block: 28px;
+
+        & input {
+            font: var(--label-md);
+        }
+
         & .label {
             gap: 10px;
             display: grid;
